@@ -1,0 +1,13 @@
+.vs/
+.vscode/
+**/bin/
+**/obj/
+*.suo
+*.user
+*.log
+*.sqlite*
+*.db*
+*.pfx
+*.key
+*.env
+*.local.*
