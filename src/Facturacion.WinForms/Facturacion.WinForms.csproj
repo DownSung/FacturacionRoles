@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>Facturacion</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Facturacion.Datos/Facturacion.Datos.csproj" />
+    <ProjectReference Include="../Facturacion.Core/Facturacion.Core.csproj" />
+  </ItemGroup>
+</Project>
